@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,roc_auc,test_n
+XGBoost,0.9726,0.9675,0.9675,0.9675,0.9804,73
