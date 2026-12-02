@@ -1,0 +1,11 @@
+Thyroid cancer recurrence - XGBoost - run summary
+Dataset rows after dropping duplicates: 364
+Train n: 291, test n: 73
+Test accuracy: 0.9726 (71/73)
+Precision (macro): 0.9675
+Recall (macro): 0.9675
+F1 (macro): 0.9675
+ROC-AUC: 0.9804
+5-fold CV mean accuracy (train): 0.9449 (std 0.0277)
+Majority-class test accuracy: 0.6986
+Seed: 42
