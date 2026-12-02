@@ -1,0 +1,17 @@
+feature,importance
+Stage,0.5645
+Response,0.2689
+Risk,0.0855
+Adenopathy,0.0152
+Age,0.0149
+Gender,0.0142
+N,0.011
+T,0.0093
+Physical Examination,0.0082
+Pathology,0.0052
+Focality,0.0031
+Hx Smoking,0.0
+Hx Radiothreapy,0.0
+Thyroid Function,0.0
+Smoking,0.0
+M,0.0

@@ -1,0 +1,17 @@
+feature,association_with_target,measure
+Response,0.8967,Cramer V
+Risk,0.7324,Cramer V
+Adenopathy,0.6331,Cramer V
+N,0.6246,Cramer V
+T,0.5996,Cramer V
+Stage,0.4994,Cramer V
+Focality,0.3624,Cramer V
+M,0.3373,Cramer V
+Smoking,0.3165,Cramer V
+Gender,0.3101,Cramer V
+Pathology,0.2511,Cramer V
+Age,0.2489,correlation
+Physical Examination,0.1782,Cramer V
+Hx Radiothreapy,0.1499,Cramer V
+Thyroid Function,0.1262,Cramer V
+Hx Smoking,0.1172,Cramer V

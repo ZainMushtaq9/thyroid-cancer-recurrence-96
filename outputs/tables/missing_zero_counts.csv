@@ -1,0 +1,21 @@
+column,missing,missing_pct,zeros
+Age,0,0.0,0
+Gender,0,0.0,0
+Smoking,0,0.0,0
+Hx Smoking,0,0.0,0
+Hx Radiothreapy,0,0.0,0
+Thyroid Function,0,0.0,0
+Physical Examination,0,0.0,0
+Adenopathy,0,0.0,0
+Pathology,0,0.0,0
+Focality,0,0.0,0
+Risk,0,0.0,0
+T,0,0.0,0
+N,0,0.0,0
+M,0,0.0,0
+Stage,0,0.0,0
+Response,0,0.0,0
+Recurred,0,0.0,0
+Risk_enc,0,0.0,230
+Stage_enc,0,0.0,314
+Pathology_enc,0,0.0,45

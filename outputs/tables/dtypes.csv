@@ -1,0 +1,21 @@
+column,dtype,non_null,unique
+Age,int64,364,65
+Gender,str,364,2
+Smoking,str,364,2
+Hx Smoking,str,364,2
+Hx Radiothreapy,str,364,2
+Thyroid Function,str,364,5
+Physical Examination,str,364,5
+Adenopathy,str,364,6
+Pathology,str,364,4
+Focality,str,364,2
+Risk,str,364,3
+T,str,364,7
+N,str,364,3
+M,str,364,2
+Stage,str,364,5
+Response,str,364,4
+Recurred,str,364,2
+Risk_enc,int64,364,3
+Stage_enc,int64,364,5
+Pathology_enc,int64,364,4

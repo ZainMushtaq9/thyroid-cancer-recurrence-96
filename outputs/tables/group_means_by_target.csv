@@ -1,0 +1,55 @@
+feature,value,n,recurrence_rate
+Gender,F,293,0.2253
+Gender,M,71,0.5915
+Smoking,No,315,0.2381
+Smoking,Yes,49,0.6735
+Hx Smoking,No,336,0.2798
+Hx Smoking,Yes,28,0.5
+Hx Radiothreapy,No,357,0.2857
+Hx Radiothreapy,Yes,7,0.8571
+Thyroid Function,Clinical Hyperthyroidism,20,0.15
+Thyroid Function,Clinical Hypothyroidism,12,0.1667
+Thyroid Function,Euthyroid,313,0.3131
+Thyroid Function,Subclinical Hyperthyroidism,5,0.0
+Thyroid Function,Subclinical Hypothyroidism,14,0.3571
+Physical Examination,Diffuse goiter,7,0.0
+Physical Examination,Multinodular goiter,135,0.3852
+Physical Examination,Normal,7,0.2857
+Physical Examination,Single nodular goiter-left,88,0.2955
+Physical Examination,Single nodular goiter-right,127,0.2205
+Adenopathy,Bilateral,32,0.8438
+Adenopathy,Extensive,7,1.0
+Adenopathy,Left,17,0.7059
+Adenopathy,No,258,0.1163
+Adenopathy,Posterior,2,1.0
+Adenopathy,Right,48,0.625
+Pathology,Follicular,28,0.4286
+Pathology,Hurthel cell,20,0.3
+Pathology,Micropapillary,45,0.0
+Pathology,Papillary,271,0.3321
+Focality,Multi-Focal,136,0.5147
+Focality,Uni-Focal,228,0.1667
+Risk,High,32,1.0
+Risk,Intermediate,102,0.6275
+Risk,Low,230,0.0522
+T,T1a,46,0.0217
+T,T1b,40,0.125
+T,T2,138,0.1449
+T,T3a,96,0.4271
+T,T3b,16,0.875
+T,T4a,20,0.95
+T,T4b,8,1.0
+N,N0,249,0.1084
+N,N1a,22,0.4545
+N,N1b,93,0.7634
+M,M0,346,0.2601
+M,M1,18,1.0
+Stage,I,314,0.207
+Stage,II,32,0.7812
+Stage,III,4,1.0
+Stage,IVA,3,1.0
+Stage,IVB,11,1.0
+Response,Biochemical Incomplete,23,0.4783
+Response,Excellent,189,0.0053
+Response,Indeterminate,61,0.1148
+Response,Structural Incomplete,91,0.978

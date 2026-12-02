@@ -1,0 +1,21 @@
+column,unique,unique_pct,min,max
+Age,65,17.86,15,82
+Gender,2,0.55,,
+Smoking,2,0.55,,
+Hx Smoking,2,0.55,,
+Hx Radiothreapy,2,0.55,,
+Thyroid Function,5,1.37,,
+Physical Examination,5,1.37,,
+Adenopathy,6,1.65,,
+Pathology,4,1.1,,
+Focality,2,0.55,,
+Risk,3,0.82,,
+T,7,1.92,,
+N,3,0.82,,
+M,2,0.55,,
+Stage,5,1.37,,
+Response,4,1.1,,
+Recurred,2,0.55,,
+Risk_enc,3,0.82,0,2
+Stage_enc,5,1.37,0,4
+Pathology_enc,4,1.1,0,3
