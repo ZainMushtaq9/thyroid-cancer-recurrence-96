@@ -91,7 +91,7 @@ Best model by test ROC-AUC (the notebook's selection rule): **XGBoost** (0.9875)
 ### Classification report — XGBoost, test set (n = 73)
 
 | Class | Precision | Recall | F1-score | Support |
-|---|---|---|---|
+|---|---|---|---|---|
 | No recurrence | 0.9796 | 0.9412 | 0.9600 | 51 |
 | Recurred | 0.8750 | 0.9545 | 0.9130 | 22 |
 | **Accuracy** | | | **0.9452** | **73** |
